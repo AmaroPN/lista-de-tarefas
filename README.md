@@ -16,7 +16,7 @@ Aplicação de gerenciamento de tarefas desenvolvida com HTML5, CSS3 e JavaScrip
 
 - HTML5
 - CSS3
-- JavaScript (sem frameworks)
+- JavaScript
 - LocalStorage API
 
 ## Como usar
